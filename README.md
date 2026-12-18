@@ -1,7 +1,7 @@
 # AI-Powered College Placement Intelligence & Student Skill Gap Analyzer
 
 ## Project Description
-A web-based placement intelligence platform designed for Jeppiaar University to analyze student skills, identify skill gaps, match students with company requirements, and improve placement readiness.
+A web-based placement intelligence platform designed for College to analyze student skills, identify skill gaps, match students with company requirements, and improve placement readiness.
 
 ## Technologies Used
 - Frontend: React.js, Tailwind CSS
